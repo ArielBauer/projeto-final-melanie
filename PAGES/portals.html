@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portals Álbum - Projeto final</title>
+  <!-- Esta página está dentro de PAGES, então os caminhos começam com ../ -->
+  <link rel="stylesheet" href="../SCRIPTS/CSS/style.css">
+</head>
+<body class="tema-portals">
+
+  <!-- BARRA SUPERIOR: o nome do projeto se repete; o nome da página MUDA -->
+  <header class="topo">
+    <div class="titulos-topo">
+      <p class="nome-projeto">Projeto final</p>
+      <p class="nome-pagina">Portals Álbum</p>
+    </div>
+
+    <!-- Opções de acessibilidade (os botões ganham função no script.js depois) -->
+    <div class="acessibilidade" role="group" aria-label="Opções de acessibilidade">
+      <button type="button" id="btn-aumentar">A+</button>
+      <button type="button" id="btn-diminuir">A-</button>
+      <button type="button" id="btn-contraste">Contraste</button>
+    </div>
+  </header>
+
+  <div class="corpo">
+
+    <!-- MENU LATERAL: igual em todas as páginas; só muda qual item está marcado como página atual -->
+    <nav class="menu" aria-label="Menu principal">
+      <ul>
+        <li><a href="../index.html">Página inicial</a></li>
+        <li><a href="crybaby.html">Cry Baby</a></li>
+        <li><a href="k-12.html">K-12</a></li>
+        <li><a href="portals.html" aria-current="page">Portals</a></li>
+      </ul>
+    </nav>
+
+    <!-- CONTEÚDO: a estrutura é igual; o que está dentro MUDA em cada página -->
+    <main>
+      <h1>O encerramento: Portals</h1>
+
+      <div class="apresentacao">
+        <p>
+          Portals, lançado em 31 de março de 2023, encerra a história de Cry Baby. O álbum começa com a morte da personagem, na música Death, 
+          e mostra sua jornada no pós-vida, presa entre a Terra e o outro mundo, até a reencarnação. 
+          Portals é um ciclo: as músicas se ligam e seguem uma ordem, e a última, Womb, leva de volta à primeira. Se o álbum tocar em repetição, ele vira um loop, 
+          como a própria reencarnação, em que a vida e a morte nunca terminam de verdade.
+        </p>
+        <img src="../SCRIPTS/IMGS/portals.png" alt="Descrição da imagem">
+      </div>
+      <!-- Carrossel das músicas: copie um bloco <figure> para cada música.
+           O alt fica vazio porque o nome da música já está na legenda. -->
+      <section class="galeria" aria-label="Músicas do álbum Portals" tabindex="0">
+        <figure>
+          <img src="../SCRIPTS/IMGS/portals.png" alt="Capa do álbum Portals">
+          <figcaption>DEATH</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/portals.png" alt="Capa do álbum Portals">
+          <figcaption>VOID</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/portals.png" alt="Capa do álbum Portals">
+          <figcaption>TUNNEL VISION</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/portals.png" alt="Capa do álbum Portals">
+          <figcaption>FAERIE SOIRÉE</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/portals.png" alt="Capa do álbum Portals">
+          <figcaption>LIGHT SHOWER</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/portals.png" alt="Capa do álbum Portals">
+          <figcaption>SPIDER WEB</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/portals.png" alt="Capa do álbum Portals">
+          <figcaption>LEECHES</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/portals.png" alt="Capa do álbum Portals">
+          <figcaption>BATTLE OF THE LARYNX</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/portals.png" alt="Capa do álbum Portals">
+          <figcaption>THE CONTORTIONIST</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/portals.png" alt="Capa do álbum Portals">
+          <figcaption>MOON CYCLE</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/portals.png" alt="Capa do álbum Portals">
+          <figcaption>NYMPHOLOGY</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/portals.png" alt="Capa do álbum Portals">
+          <figcaption>EVIL</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/portals.png" alt="Capa do álbum Portals">
+          <figcaption>WOMB</figcaption>
+        </figure>
+      </section>
+    </main>
+
+  </div>
+
+<script src="../SCRIPTS/JS/script.js" defer></script>
+</body>
+</html>

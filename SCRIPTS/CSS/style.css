@@ -1,0 +1,359 @@
+/* ==========================================================
+   Projeto final - estilos compartilhados por todas as páginas
+   ========================================================== */
+
+/* 1. CORES E TAMANHOS EM UM SÓ LUGAR
+   Trocar um valor aqui muda o site inteiro. */
+:root {
+  --cor-topo: #becea5ef;
+  --cor-lateral: #f7afdcd3;
+  --cor-botao: #97d3cee1;
+  --cor-botao-texto: #1a1a1a;
+  --cor-fundo: #fff7f6;
+  --cor-texto: #1a1a1a;
+  --cor-caixa: #efd1fb70;
+  --cor-faixa: #efd1fb70;
+  --cor-painel: #ffffff;
+  --tamanho-base: 100%;
+}
+
+/* 2. TEMAS: UMA PALETA PASTEL POR PÁGINA
+   Cada página escolhe o tema pela classe do <body>.
+   Para ajustar as cores às capas, mude só os valores abaixo.
+   Mantenha o texto escuro sobre as cores claras (contraste). */
+body.tema-crybaby {
+  --cor-topo: #fbdde8;
+  --cor-lateral: #f6c1d5;
+  --cor-botao: #a9cdf2;
+  --cor-caixa: #f8e3ec;
+  --cor-faixa: #f8e3ec;
+}
+
+body.tema-k-12 {
+  --cor-topo: #f5ddf1;
+  --cor-lateral: #fae4ff;
+  --cor-botao: #a4c7df;
+  --cor-caixa: #ffe7ee;
+  --cor-faixa: #ffe7ee;
+}
+
+body.tema-portals {
+  --cor-topo: #819972;
+  --cor-lateral: #788f6a;
+  --cor-botao: #ffa7c1e7;
+  --cor-caixa: #fdc3d9d3;
+  --cor-faixa: #fdc3d9d3;
+}
+
+html {
+  font-size: var(--tamanho-base);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* O body ocupa a tela toda: o .corpo (menu + conteúdo) cresce
+   para preencher o espaço que sobra embaixo da barra superior. */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  font-family: "Open Sans", Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  background: var(--cor-fundo);
+  color: var(--cor-texto);
+}
+
+/* 3. BARRA SUPERIOR */
+.topo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 2rem;
+  background: var(--cor-topo);
+  color: var(--cor-texto);
+}
+
+.nome-projeto,
+.nome-pagina {
+  margin: 0;
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.acessibilidade {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem;
+  border-radius: 999px;
+  background: var(--cor-painel);
+}
+
+.acessibilidade button {
+  padding: 0.4rem 0.9rem;
+  border: 2px solid var(--cor-texto);
+  border-radius: 999px;
+  background: var(--cor-painel);
+  color: var(--cor-texto);
+  font: inherit;
+  cursor: pointer;
+}
+
+.acessibilidade button:hover {
+  background: var(--cor-botao);
+  color: var(--cor-botao-texto);
+}
+
+/* 4. CORPO: menu lateral + conteúdo lado a lado */
+.corpo {
+  display: flex;
+  flex: 1;
+}
+
+.menu {
+  flex: 0 0 22%;
+  padding: 1.5rem;
+  background: var(--cor-lateral);
+}
+
+.menu ul {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu a {
+  display: block;
+  padding: 0.8rem 1.2rem;
+  border: 3px solid transparent;
+  border-radius: 999px;
+  background: var(--cor-botao);
+  color: var(--cor-botao-texto);
+  text-align: center;
+  text-decoration: none;
+}
+
+/* Página atual: borda escura e negrito */
+.menu a[aria-current="page"] {
+  border-color: var(--cor-texto);
+  font-weight: 700;
+}
+
+.menu a:hover,
+.menu a:focus-visible {
+  outline: 3px solid var(--cor-texto);
+  outline-offset: 2px;
+}
+
+/* 5. CONTEÚDO CENTRAL */
+main {
+  flex: 1;
+  min-width: 0;
+  padding: 2rem;
+}
+
+h1 {
+  margin: 0 0 1.5rem;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  line-height: 1.1;
+}
+
+/* Texto à esquerda, imagem principal (menor) à direita */
+.apresentacao {
+  display: grid;
+  grid-template-columns: 1fr minmax(10rem, 15rem);
+  gap: 2rem;
+  align-items: start;
+}
+
+.apresentacao p {
+  min-height: 10rem;
+  margin: 0;
+  padding: 1.5rem 2rem;
+  border-radius: 2rem;
+  background: var(--cor-caixa);
+  font-size: 1.1rem;
+}
+
+.apresentacao img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 2rem;
+  background: var(--cor-caixa);
+}
+
+/* 6. FAIXA INFERIOR: CARROSSEL HORIZONTAL (álbuns ou músicas)
+   Quando os itens não cabem, a faixa rola para o lado e cada
+   item "encaixa" ao parar (scroll-snap). Não precisa de JavaScript. */
+.galeria {
+  --tamanho-item: 9rem;
+  display: flex;
+  gap: 1.25rem;
+  margin-top: 2rem;
+  padding: 1.25rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 1.25rem;
+  border-radius: 2rem;
+  background: var(--cor-faixa);
+}
+
+/* Barra de rolagem do carrossel, mais grossa e fácil de arrastar
+   (Chrome, Edge e Safari). Cores vêm das variáveis do tema. */
+.galeria::-webkit-scrollbar {
+  height: 1rem;
+}
+
+.galeria::-webkit-scrollbar-track {
+  margin-inline: 1rem;
+  border-radius: 999px;
+  background: var(--cor-caixa);
+}
+
+.galeria::-webkit-scrollbar-thumb {
+  border: 2px solid var(--cor-texto);
+  border-radius: 999px;
+  background: var(--cor-botao);
+}
+
+/* Firefox usa outras propriedades; "auto" é a barra de tamanho normal */
+@supports (-moz-appearance: none) {
+  .galeria {
+    scrollbar-width: auto;
+    scrollbar-color: var(--cor-texto) var(--cor-caixa);
+  }
+}
+
+.galeria > * {
+  flex: 0 0 var(--tamanho-item);
+  width: var(--tamanho-item);
+  scroll-snap-align: start;
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Com poucos itens, centraliza; com muitos, começa da esquerda */
+.galeria > :first-child {
+  margin-left: auto;
+}
+
+.galeria > :last-child {
+  margin-right: auto;
+}
+
+.galeria figure {
+  margin: 0;
+  text-align: center;
+}
+
+.galeria img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 1.25rem;
+  background: var(--cor-caixa);
+}
+
+.galeria figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.galeria:focus-visible {
+  outline: 3px solid var(--cor-texto);
+  outline-offset: 2px;
+}
+
+.galeria a:hover img,
+.galeria a:focus-visible img {
+  outline: 4px solid var(--cor-botao);
+}
+
+/* 7. CELULAR E TELAS ESTREITAS */
+@media (max-width: 800px) {
+  .topo {
+    padding: 1rem;
+  }
+
+  .corpo {
+    flex-direction: column;
+  }
+
+  .menu {
+    flex: none;
+    padding: 1rem;
+  }
+
+  /* Menu em grade: os quatro botões sempre têm a mesma largura */
+  .menu ul {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.75rem;
+  }
+
+  .menu a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    padding: 0.6rem 0.4rem;
+  }
+
+  main {
+    padding: 1rem;
+  }
+
+  .apresentacao {
+    grid-template-columns: 1fr;
+  }
+
+  .apresentacao img {
+    max-width: 13rem;
+    margin: 0 auto;
+  }
+
+  .galeria {
+    --tamanho-item: 7rem;
+    gap: 1rem;
+    padding: 1rem;
+    scroll-padding-inline: 1rem;
+  }
+}
+
+/* Telas muito estreitas: menu em duas colunas */
+@media (max-width: 560px) {
+  .menu ul {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* 8. ALTO CONTRASTE (ativado pelo script.js, na próxima etapa)
+   Fica por último para vencer as cores dos temas. */
+body.alto-contraste {
+  --cor-topo: #132004;
+  --cor-lateral: #132004;
+  --cor-botao: #b778ff;
+  --cor-botao-texto: #000000;
+  --cor-fundo: #203a03;
+  --cor-texto: #ffffff;
+  --cor-caixa: #412253;
+  --cor-faixa: #412253;
+  --cor-painel: #2b113a;
+}
+
+body.alto-contraste .topo,
+body.alto-contraste .acessibilidade,
+body.alto-contraste .galeria {
+  border: 2px solid var(--cor-botao);
+}

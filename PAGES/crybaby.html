@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CryBaby Álbum - Projeto final</title>
+  <!-- Esta página está dentro de PAGES, então os caminhos começam com ../ -->
+  <link rel="stylesheet" href="../SCRIPTS/CSS/style.css">
+</head>
+<body class="tema-crybaby">
+
+  <!-- BARRA SUPERIOR: o nome do projeto se repete; o nome da página MUDA -->
+  <header class="topo">
+    <div class="titulos-topo">
+      <p class="nome-projeto">Projeto final</p>
+      <p class="nome-pagina">CryBaby Álbum</p>
+    </div>
+
+    <!-- Opções de acessibilidade (os botões ganham função no script.js depois) -->
+    <div class="acessibilidade" role="group" aria-label="Opções de acessibilidade">
+      <button type="button" id="btn-aumentar">A+</button>
+      <button type="button" id="btn-diminuir">A-</button>
+      <button type="button" id="btn-contraste">Contraste</button>
+    </div>
+  </header>
+
+  <div class="corpo">
+
+    <!-- MENU LATERAL: igual em todas as páginas; só muda qual item está marcado como página atual -->
+    <nav class="menu" aria-label="Menu principal">
+      <ul>
+        <li><a href="../index.html">Página inicial</a></li>
+        <li><a href="crybaby.html" aria-current="page">Cry Baby</a></li>
+        <li><a href="k-12.html">K-12</a></li>
+        <li><a href="portals.html">Portals</a></li>
+      </ul>
+    </nav>
+
+    <!-- CONTEÚDO: a estrutura é igual; o que está dentro MUDA em cada página -->
+    <main>
+      <h1>O Primeiro Album: Cry Baby</h1>
+
+      <div class="apresentacao">
+        <p>
+          Cry Baby foi o álbum de estreia da Melanie Martinez, lançado em 14 de agosto de 2015. Foi ele que trouxe a fama para a cantora: 
+          chegou ao 6º lugar da lista Billboard 200 dos Estados Unidos e mostrou o estilo que a tornou única, que mistura imagens infantis, 
+          como bonecas e brinquedos, com temas sombrios. É aqui que a história começa. Conhecemos Cry Baby, uma menina muito sensível, 
+          e os traumas que ela carrega desde pequena. Cada música mostra um pedaço desse começo e prepara o caminho para os próximos álbuns.
+        </p>
+        <img src="../SCRIPTS/IMGS/crybaby.png" alt="Descrição da imagem">
+      </div>
+      <!-- Carrossel das músicas: copie um bloco <figure> para cada música.
+           O alt fica vazio porque o nome da música já está na legenda. -->
+      <section class="galeria" aria-label="Músicas do álbum Cry Baby" tabindex="0">
+        <figure>
+          <img src="../SCRIPTS/IMGS/crybaby.png" alt="Capa do álbum Cry Baby">
+          <figcaption>Cry Baby</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/crybaby.png" alt="Capa do álbum Cry Baby">
+          <figcaption>Dollhouse</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/crybaby.png" alt="Capa do álbum Cry Baby">
+          <figcaption>Sippy Cup</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/crybaby.png" alt="Capa do álbum Cry Baby">
+          <figcaption>Carousel</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/crybaby.png" alt="Capa do álbum Cry Baby">
+          <figcaption>Alphabet Boy</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/crybaby.png" alt="Capa do álbum Cry Baby">
+          <figcaption>Soap</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/crybaby.png" alt="Capa do álbum Cry Baby">
+          <figcaption>Training Wheels</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/crybaby.png" alt="Capa do álbum Cry Baby">
+          <figcaption>Pity Party</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/crybaby.png" alt="Capa do álbum Cry Baby">
+          <figcaption>Tag, You're It</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/crybaby.png" alt="Capa do álbum Cry Baby">
+          <figcaption>Milk and Cookies</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/crybaby.png" alt="Capa do álbum Cry Baby">
+          <figcaption>Pacify Her</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/crybaby.png" alt="Capa do álbum Cry Baby">
+          <figcaption>Mrs. Potato Head</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/crybaby.png" alt="Capa do álbum Cry Baby">
+          <figcaption>Mad Hatter</figcaption>
+        </figure>
+      </section>
+    </main>
+
+  </div>
+
+<script src="../SCRIPTS/JS/script.js" defer></script>
+</body>
+</html>

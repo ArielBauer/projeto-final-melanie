@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página inicial - Projeto final</title>
+  <link rel="stylesheet" href="SCRIPTS/CSS/style.css">
+</head>
+<body>
+
+  <!-- BARRA SUPERIOR: o nome do projeto se repete; o nome da página MUDA -->
+  <header class="topo">
+    <div class="titulos-topo">
+      <p class="nome-projeto">Projeto final</p>
+      <p class="nome-pagina">Página inicial</p>
+    </div>
+
+    <!-- Opções de acessibilidade (os botões ganham função no script.js depois) -->
+    <div class="acessibilidade" role="group" aria-label="Opções de acessibilidade">
+      <button type="button" id="btn-aumentar">A+</button>
+      <button type="button" id="btn-diminuir">A-</button>
+      <button type="button" id="btn-contraste">Contraste</button>
+    </div>
+  </header>
+
+  <div class="corpo">
+
+    <!-- MENU LATERAL: igual em todas as páginas; só muda qual item está marcado como página atual -->
+    <nav class="menu" aria-label="Menu principal">
+      <ul>
+        <li><a href="index.html" aria-current="page">Página inicial</a></li>
+        <li><a href="PAGES/crybaby.html">Cry Baby</a></li>
+        <li><a href="PAGES/k-12.html">K-12</a></li>
+        <li><a href="PAGES/portals.html">Portals</a></li>
+      </ul>
+    </nav>
+
+    <!-- CONTEÚDO: a estrutura é igual; o que está dentro MUDA em cada página -->
+    <main>
+      <h1>Sobre Melanie Martinez</h1>
+
+      <div class="apresentacao">
+        <p>
+          Melanie Martinez é uma cantora e compositora norte-americana, nascida em 1995, em Nova York. Ficou conhecida em 2012, 
+          ao participar do programa The Voice dos Estados Unidos, e depois criou um universo só dela, com músicas, clipes e visual muito marcantes. 
+          Seus três primeiros álbuns, Cry Baby, K-12 e Portals, contam uma única história: a de Cry Baby, uma personagem criada por ela, seu alter ego. 
+          Neste site você acompanha essa trajetória na ordem certa, da infância da personagem até a sua morte e o seu renascimento. Escolha um álbum abaixo para começar.
+        </p>
+        <img src="SCRIPTS/IMGS/melanie.png" alt="Imagem da cantora Melanie Martinez com cabelo castanho e mechas loiras 
+        amarrado em um coque com uma fina fita branca, uma maquiagem simples com detalhes nos olhos um batom rosa claro 
+        e um vetsido verde claro com glitter.">
+      </div>
+      <!-- Na página inicial: os três álbuns. Nas outras: a capa do álbum e as músicas -->
+      <section class="galeria" aria-label="Álbuns">
+        <a href="PAGES/crybaby.html">
+          <figure>
+            <img src="SCRIPTS/IMGS/crybaby.png" alt="Capa do álbum Cry Baby">
+            <figcaption>Cry Baby</figcaption>
+          </figure>
+        </a>
+        <a href="PAGES/k-12.html">
+          <figure>
+            <img src="SCRIPTS/IMGS/k-12.png" alt="Capa do álbum K-12">
+            <figcaption>K-12</figcaption>
+          </figure>
+        </a>
+        <a href="PAGES/portals.html">
+          <figure>
+            <img src="SCRIPTS/IMGS/portals.png" alt="Capa do álbum Portals">
+            <figcaption>Portals</figcaption>
+          </figure>
+        </a>
+      </section>
+    </main>
+
+  </div>
+
+<script src="SCRIPTS/JS/script.js" defer></script>
+</body>
+</html>

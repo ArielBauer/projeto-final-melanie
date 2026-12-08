@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>K-12 Álbum - Projeto final</title>
+  <!-- Esta página está dentro de PAGES, então os caminhos começam com ../ -->
+  <link rel="stylesheet" href="../SCRIPTS/CSS/style.css">
+</head>
+<body class="tema-k-12">
+
+  <!-- BARRA SUPERIOR: o nome do projeto se repete; o nome da página MUDA -->
+  <header class="topo">
+    <div class="titulos-topo">
+      <p class="nome-projeto">Projeto final</p>
+      <p class="nome-pagina">K-12 Álbum</p>
+    </div>
+
+    <!-- Opções de acessibilidade (os botões ganham função no script.js depois) -->
+    <div class="acessibilidade" role="group" aria-label="Opções de acessibilidade">
+      <button type="button" id="btn-aumentar">A+</button>
+      <button type="button" id="btn-diminuir">A-</button>
+      <button type="button" id="btn-contraste">Contraste</button>
+    </div>
+  </header>
+
+  <div class="corpo">
+
+    <!-- MENU LATERAL: igual em todas as páginas; só muda qual item está marcado como página atual -->
+    <nav class="menu" aria-label="Menu principal">
+      <ul>
+        <li><a href="../index.html">Página inicial</a></li>
+        <li><a href="crybaby.html">Cry Baby</a></li>
+        <li><a href="k-12.html" aria-current="page">K-12</a></li>
+        <li><a href="portals.html">Portals</a></li>
+      </ul>
+    </nav>
+
+    <!-- CONTEÚDO: a estrutura é igual; o que está dentro MUDA em cada página -->
+    <main>
+      <h1>O filme: K-12</h1>
+
+      <div class="apresentacao">
+        <p>
+          K-12 foi lançado em 6 de setembro de 2019 e é especial porque veio acompanhado de um filme. 
+          Melanie escreveu o roteiro, codirigiu o filme com Alissa Torvinen e atuou como Cry Baby. 
+          O filme reúne os clipes das músicas e ficou disponível no YouTube. K-12 é o nome que os Estados Unidos dão à escola completa, 
+          da educação infantil até o último ano do ensino médio. Por isso, o álbum acompanha a trajetória de Cry Baby na escola, do começo até o fim, 
+          e mostra como é crescer enfrentando os problemas desse ambiente.
+        </p>
+        <img src="../SCRIPTS/IMGS/k-12.png" alt="Descrição da imagem">
+      </div>
+      <!-- Carrossel das músicas: copie um bloco <figure> para cada música.
+           O alt fica vazio porque o nome da música já está na legenda. -->
+      <section class="galeria" aria-label="Músicas do álbum K-12" tabindex="0">
+        <figure>
+          <img src="../SCRIPTS/IMGS/k-12.png" alt="Capa do álbum K-12">
+          <figcaption>Wheels on the Bus</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/k-12.png" alt="Capa do álbum K-12">
+          <figcaption>Class Fight</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/k-12.png" alt="Capa do álbum K-12">
+          <figcaption>The Principal</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/k-12.png" alt="Capa do álbum K-12">
+          <figcaption>Show & Tell</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/k-12.png" alt="Capa do álbum K-12">
+          <figcaption>Nurse's Office</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/k-12.png" alt="Capa do álbum K-12">
+          <figcaption>Drama Club</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/k-12.png" alt="Capa do álbum K-12">
+          <figcaption>Strawberry Shortcake</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/k-12.png" alt="Capa do álbum K-12">
+          <figcaption>Lunchbox Friends</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/k-12.png" alt="Capa do álbum K-12">
+          <figcaption>Orange Juice</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/k-12.png" alt="Capa do álbum K-12">
+          <figcaption>Detention</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/k-12.png" alt="Capa do álbum K-12">
+          <figcaption>Teacher's Pet</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/k-12.png" alt="Capa do álbum K-12">
+          <figcaption>High School Sweethearts</figcaption>
+        </figure>
+        <figure>
+          <img src="../SCRIPTS/IMGS/k-12.png" alt="Capa do álbum K-12">
+          <figcaption>Recess</figcaption>
+        </figure>
+      </section>
+    </main>
+
+  </div>
+
+<script src="../SCRIPTS/JS/script.js" defer></script>
+</body>
+</html>
