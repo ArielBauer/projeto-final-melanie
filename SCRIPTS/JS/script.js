@@ -11,10 +11,7 @@ const FONTE_MIN = 80;
 const FONTE_MAX = 150;
 const PASSO = 10;
 
-/* 1. MEMÓRIA ENTRE PÁGINAS
-   Cada página HTML é carregada do zero, então sem isto a escolha
-   da pessoa sumiria ao trocar de página. O localStorage guarda o
-   valor no navegador. O try/catch evita erro se ele estiver bloqueado. */
+/* MEMÓRIA ENTRE PÁGINAS */
 function lerSalvo(chave) {
   try {
     return localStorage.getItem(chave);
@@ -31,9 +28,7 @@ function salvar(chave, valor) {
   }
 }
 
-/* 2. TAMANHO DA FONTE
-   O CSS usa rem, e o rem depende do font-size do <html>, que vem da
-   variável --tamanho-base. Trocar essa variável aumenta o site todo. */
+/* TAMANHO DA FONTE */
 let tamanhoFonte = Number(lerSalvo(CHAVE_FONTE));
 if (!(tamanhoFonte >= FONTE_MIN && tamanhoFonte <= FONTE_MAX)) {
   tamanhoFonte = FONTE_PADRAO;
@@ -49,9 +44,7 @@ function mudarFonte(variacao) {
   aplicarFonte();
 }
 
-/* 3. ALTO CONTRASTE
-   Liga ou desliga a classe "alto-contraste" no <body>. O CSS cuida
-   do resto, porque essa classe redefine as variáveis de cor. */
+/* ALTO CONTRASTE */
 const botaoContraste = document.getElementById("btn-contraste");
 
 function aplicarContraste(ativo) {
@@ -68,7 +61,7 @@ function alternarContraste() {
   aplicarContraste(!ativo); // segundo clique = volta ao normal
 }
 
-/* 4. LIGAR OS BOTÕES E RESTAURAR A ESCOLHA ANTERIOR */
+/* LIGAR OS BOTÕES E RESTAURAR A ESCOLHA */
 const botaoAumentar = document.getElementById("btn-aumentar");
 const botaoDiminuir = document.getElementById("btn-diminuir");
 

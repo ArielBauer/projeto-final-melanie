@@ -2,8 +2,7 @@
    Projeto final - estilos compartilhados por todas as páginas
    ========================================================== */
 
-/* 1. CORES E TAMANHOS EM UM SÓ LUGAR
-   Trocar um valor aqui muda o site inteiro. */
+/* CORES E TAMANHOS EM UM SÓ LUGAR */
 :root {
   --cor-topo: #becea5ef;
   --cor-lateral: #f7afdcd3;
@@ -17,10 +16,7 @@
   --tamanho-base: 100%;
 }
 
-/* 2. TEMAS: UMA PALETA PASTEL POR PÁGINA
-   Cada página escolhe o tema pela classe do <body>.
-   Para ajustar as cores às capas, mude só os valores abaixo.
-   Mantenha o texto escuro sobre as cores claras (contraste). */
+/* TEMAS: UMA PALETA PASTEL POR PÁGINA*/
 body.tema-crybaby {
   --cor-topo: #fbdde8;
   --cor-lateral: #f6c1d5;
@@ -53,8 +49,7 @@ html {
   box-sizing: border-box;
 }
 
-/* O body ocupa a tela toda: o .corpo (menu + conteúdo) cresce
-   para preencher o espaço que sobra embaixo da barra superior. */
+
 body {
   display: flex;
   flex-direction: column;
@@ -66,7 +61,7 @@ body {
   color: var(--cor-texto);
 }
 
-/* 3. BARRA SUPERIOR */
+/* BARRA SUPERIOR */
 .topo {
   display: flex;
   flex-wrap: wrap;
@@ -110,7 +105,7 @@ body {
   color: var(--cor-botao-texto);
 }
 
-/* 4. CORPO: menu lateral + conteúdo lado a lado */
+
 .corpo {
   display: flex;
   flex: 1;
@@ -154,7 +149,7 @@ body {
   outline-offset: 2px;
 }
 
-/* 5. CONTEÚDO CENTRAL */
+/* CONTEÚDO CENTRAL */
 main {
   flex: 1;
   min-width: 0;
@@ -167,7 +162,7 @@ h1 {
   line-height: 1.1;
 }
 
-/* Texto à esquerda, imagem principal (menor) à direita */
+
 .apresentacao {
   display: grid;
   grid-template-columns: 1fr minmax(10rem, 15rem);
@@ -192,9 +187,7 @@ h1 {
   background: var(--cor-caixa);
 }
 
-/* 6. FAIXA INFERIOR: CARROSSEL HORIZONTAL (álbuns ou músicas)
-   Quando os itens não cabem, a faixa rola para o lado e cada
-   item "encaixa" ao parar (scroll-snap). Não precisa de JavaScript. */
+/* FAIXA INFERIOR: CARROSSEL HORIZONTAL */
 .galeria {
   --tamanho-item: 9rem;
   display: flex;
@@ -208,8 +201,7 @@ h1 {
   background: var(--cor-faixa);
 }
 
-/* Barra de rolagem do carrossel, mais grossa e fácil de arrastar
-   (Chrome, Edge e Safari). Cores vêm das variáveis do tema. */
+/* Barra de rolagem do carrossel */
 .galeria::-webkit-scrollbar {
   height: 1rem;
 }
@@ -280,7 +272,7 @@ h1 {
   outline: 4px solid var(--cor-botao);
 }
 
-/* 7. CELULAR E TELAS ESTREITAS */
+/* CELULAR E TELAS ESTREITAS */
 @media (max-width: 800px) {
   .topo {
     padding: 1rem;
@@ -295,7 +287,7 @@ h1 {
     padding: 1rem;
   }
 
-  /* Menu em grade: os quatro botões sempre têm a mesma largura */
+  /* Menu em grade */
   .menu ul {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -338,8 +330,7 @@ h1 {
   }
 }
 
-/* 8. ALTO CONTRASTE (ativado pelo script.js, na próxima etapa)
-   Fica por último para vencer as cores dos temas. */
+/* ALTO CONTRASTE */
 body.alto-contraste {
   --cor-topo: #132004;
   --cor-lateral: #132004;
@@ -356,4 +347,16 @@ body.alto-contraste .topo,
 body.alto-contraste .acessibilidade,
 body.alto-contraste .galeria {
   border: 2px solid var(--cor-botao);
+}
+
+/* Links dentro do texto de apresentação */
+.apresentacao a {
+  color: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.apresentacao a:focus-visible {
+  outline: 3px solid var(--cor-texto);
+  outline-offset: 2px;
 }
